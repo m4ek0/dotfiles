@@ -22,9 +22,9 @@ B("SUPER + TAB",    N("window-switcher"))
 B("SUPER + ALT + L",      N("session lock"))
 B("CTRL + ALT + Delete",  N("panel-toggle session"))
 
-B("SUPER + SHIFT + S", N("screenshot-region"))
-B("Print",             N("screenshot-region"))
-B("CTRL + Print",      N("screenshot-fullscreen"))
+B("SUPER + SHIFT + S", D.exec_cmd("hyprshot -z -m region -o ~/Pictures/Screenshots"))
+B("Print",             D.exec_cmd("hyprshot -z -m region -o ~/Pictures/Screenshots"))
+B("CTRL + Print",      D.exec_cmd("hyprshot -m output -m active -o ~/Pictures/Screenshots"))
 B("ALT + Print",       D.exec_cmd("hyprshot -m window --clipboard-only"))
 B("ALT + F10",         D.exec_cmd("pkill -SIGUSR1 -f '^gpu-screen-recorder'"))
 
