@@ -205,6 +205,7 @@ swappy
 syntax-highlighting
 sysfsutils
 systemd-boot-manager
+tailscale
 texinfo
 thunar
 thunar-archive-plugin
