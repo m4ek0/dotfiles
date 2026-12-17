@@ -3,6 +3,9 @@ polkit_agent        = true
 font_family         = "Maple Mono NF CN"
 date_format         = "%A, %d.%m.%Y"
 
+[brightness]
+enable_ddcutil = true
+
 [shell.greeter_sync]
 auto_sync = true
 
@@ -38,7 +41,7 @@ shadow             = false
 capsule            = false
 start  = ["cpu", "cputemp", "ram"]
 center = ["ws_open", "workspaces", "ws_close"]
-end    = ["media", "viz", "tray", "network", "volume", "notifications", "clock", "session"]
+end    = ["media", "viz", "tray", "network", "brightness", "volume", "notifications", "clock", "session"]
 
 [widget.ws_open]
 type = "text"
