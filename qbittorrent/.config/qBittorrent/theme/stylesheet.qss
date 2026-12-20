@@ -1,0 +1,28 @@
+QHeaderView {
+    background: palette(base);
+    border: none;
+    border-bottom: 1px solid palette(alternate-base);
+}
+
+QHeaderView::section {
+    background: palette(base);
+    color: palette(text);
+    padding: 6px 10px;
+    border: none;
+    border-right: 1px solid palette(alternate-base);
+    font-weight: 600;
+}
+
+QHeaderView::section:last {
+    border-right: none;
+}
+
+QHeaderView::section:hover {
+    background: palette(alternate-base);
+}
+
+QHeaderView::section:pressed,
+QHeaderView::section:checked {
+    background: palette(highlight);
+    color: palette(highlighted-text);
+}
