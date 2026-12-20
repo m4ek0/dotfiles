@@ -38,3 +38,5 @@ L({
     no_anim = true,
 })
 
+
+L({ match = { namespace = "^(selection|hyprpicker)$" }, no_anim = true })
