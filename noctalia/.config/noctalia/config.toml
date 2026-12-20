@@ -120,6 +120,11 @@ enabled = true
 input_path  = "/home/maeko/.config/noctalia/templates/zen.css"
 output_path = "/home/maeko/.config/noctalia/generated/zen.css"
 
+[theme.templates.user.readest]
+input_path  = "/home/maeko/.config/noctalia/templates/readest.json"
+output_path = "/home/maeko/.cache/noctalia/readest.json"
+post_hook   = "/home/maeko/.local/bin/readest-theme-sync.sh"
+
 [dock]
 enabled = false
 

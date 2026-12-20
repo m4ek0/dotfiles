@@ -20,6 +20,7 @@ W({ match = { class = "^(com\\.usebottles\\.bottles|OpenTabletDriver\\.UX)$" }, 
 W({ match = { class = "^(dev\\.)?(noctalia\\.Noctalia(\\.Settings)?)$" },               opacity = GLASS })
 W({ match = { class = "^(zen|firefox)$" },                                         opacity = CONTENT })
 W({ match = { class = "^(steam)$" },                                               opacity = CONTENT })
+W({ match = { class = "^(readest)$" },                                             opacity = CONTENT })
 W({ match = { class = "^([Cc]ode|com\\.microsoft\\.VSCode|dev\\.zed\\.Zed)$" },     opacity = CONTENT })
 W({ match = { class = "^(mpv|imv|org\\.kde\\.haruna)$" },                         opacity = "1.0 override 1.0 override" })
 
